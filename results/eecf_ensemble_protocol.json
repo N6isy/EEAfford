@@ -1,0 +1,61 @@
+{
+  "method": "EECF-Net",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "ensemble": "arithmetic mean of three frozen mask-logit tensors and feasibility-logit tensors before thresholding",
+  "mask_calibration": {
+    "split": "validation",
+    "grouping": "16 retained task-end-effector combinations",
+    "grid": "0.01 through 0.99 inclusive, step 0.01",
+    "objective": "ungated pooled mask IoU",
+    "thresholds": {
+      "lift": {
+        "gripper": 0.51,
+        "suction": 0.48,
+        "hook": 0.44,
+        "dexterous_hand": 0.51
+      },
+      "open": {
+        "gripper": 0.44,
+        "suction": 0.5,
+        "hook": 0.42,
+        "dexterous_hand": 0.51
+      },
+      "pull": {
+        "gripper": 0.06,
+        "suction": 0.36,
+        "hook": 0.17,
+        "dexterous_hand": 0.39
+      },
+      "press": {
+        "suction": 0.45,
+        "dexterous_hand": 0.43
+      },
+      "push": {
+        "suction": 0.3,
+        "dexterous_hand": 0.56
+      }
+    }
+  },
+  "feasibility_calibration": {
+    "split": "validation",
+    "objective": "F1 per end-effector",
+    "thresholds": {
+      "gripper": 0.2571714222431183,
+      "suction": 0.23840521275997162,
+      "hook": 0.20919495820999146,
+      "dexterous_hand": 0.07106362283229828
+    }
+  },
+  "final_metrics_percent": {
+    "ungated_mask_iou": "61.00%",
+    "predicted_gated_mask_iou": "54.40%",
+    "feasibility_macro_f1": "80.10%",
+    "feasibility_auprc": "86.80%",
+    "false_acceptance_rate": "9.30%",
+    "false_rejection_rate": "13.70%"
+  }
+}

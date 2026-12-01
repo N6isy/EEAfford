@@ -1,0 +1,12 @@
+numpy>=1.24
+torch==2.5.1
+scikit-learn>=1.4
+PyYAML>=6.0
+easydict>=1.9
+multimethod>=1.7
+shortuuid>=1.0
+termcolor>=1.1
+tqdm
+h5py
+matplotlib
+ninja

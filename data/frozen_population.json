@@ -1,0 +1,11 @@
+{
+  "train_rows": 5980,
+  "train_records": 19136,
+  "validation_rows": 810,
+  "validation_records": 2592,
+  "final_rows": 1000,
+  "final_records": 3200,
+  "source_assets": 1558,
+  "mask_files": 7790,
+  "records": 24928
+}

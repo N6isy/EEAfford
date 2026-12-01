@@ -1,0 +1,22 @@
+name: eeafford-submission
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch=2.5.1
+  - pytorch-cuda=12.1
+  - numpy
+  - scikit-learn
+  - pyyaml
+  - pip
+  - pip:
+      - easydict>=1.9
+      - multimethod>=1.7
+      - shortuuid>=1.0
+      - termcolor>=1.1
+      - tqdm
+      - h5py
+      - matplotlib
+      - ninja

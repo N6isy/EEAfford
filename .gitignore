@@ -1,0 +1,34 @@
+# Python / Build
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Experiments & checkpoints
+runs/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+
+# Large datasets & archives (hosted separately on HuggingFace)
+data/masks/
+data/materialized_manifests/
+upstream_points/
+dataset/
+*.tar.gz
+*.zip
+*.npy
+*.npz
+
+# Environment / IDE
+.env
+.venv/
+.vscode/
+.idea/
+.DS_Store
+wandb/

@@ -1,0 +1,44 @@
+{
+  "version": "phase1_four_prototypes_v1",
+  "scope": "Family-level, task-agnostic morphology prototypes; values are ordinal in [0, 1].",
+  "feature_names": [
+    "contact_multiplicity",
+    "opposition_degree",
+    "surface_patch_degree",
+    "capture_degree",
+    "distributed_contact",
+    "contact_footprint_scale",
+    "contact_layout_span",
+    "intrinsic_curvature",
+    "active_closure",
+    "kinematic_dof",
+    "rim_or_contact_compliance",
+    "normal_alignment_strictness",
+    "approach_directionality"
+  ],
+  "executors": {
+    "gripper": {
+      "description": "Parallel-jaw gripper",
+      "vector": [0.40, 1.00, 0.20, 0.20, 0.20, 0.25, 0.65, 0.10, 1.00, 0.20, 0.10, 0.50, 0.70]
+    },
+    "suction": {
+      "description": "Single medium-footprint suction cup",
+      "vector": [0.20, 0.00, 1.00, 0.00, 0.00, 0.55, 0.15, 0.00, 0.00, 0.05, 0.70, 1.00, 0.90]
+    },
+    "hook": {
+      "description": "Single rigid curved hook",
+      "vector": [0.20, 0.00, 0.10, 1.00, 0.10, 0.15, 0.20, 1.00, 0.00, 0.05, 0.05, 0.20, 0.70]
+    },
+    "dexterous_hand": {
+      "description": "Enveloping multi-finger dexterous hand",
+      "vector": [1.00, 0.70, 0.50, 0.80, 1.00, 0.70, 1.00, 0.40, 1.00, 1.00, 0.80, 0.30, 0.30]
+    }
+  },
+  "forbidden_task_leakage_fields": [
+    "can_press",
+    "can_pull",
+    "can_lift",
+    "requires_flatness",
+    "requires_edge_or_thin_part"
+  ]
+}
